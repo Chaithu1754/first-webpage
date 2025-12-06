@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Noto+Sans+Thaana:wght@100..900&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Science+Gothic:wght@100..900&display=swap');
+
+.nav-logo{
+    width: 90px;
+}
+body{
+    background-image: url('https://e0.pxfuel.com/wallpapers/846/344/desktop-wallpaper-portfolio.jpg');
+    background-size: cover;
+}
+.my-items{
+    color: white;
+    font-family: "Noto Sans Thaana", sans-serif;
+
+}
+.my-items:hover{
+    color: greenyellow;
+}
+.anchor{
+    margin-left: auto;
+}
+.body-section{
+    height: 80vh;
+}
+
+.box-left{
+    color: white;
+    text-align: center;
+    font-family: "Outfit", sans-serif;
+    padding: 20px;
+}
+.box-right{
+    
+    color: white;
+}
+.mypic{
+    width: 300px;
+    border-radius: 50%;
+}
+
+.abt-h{
+    color: white;
+    text-align: center;
+    font-family: "Outfit", sans-serif;
+}
+.abt-para{
+    color: white;
+    text-align: center;
+    font-family: "Outfit", sans-serif;
+}
+.pro-h{
+    color: skyblue;
+    text-align: center;
+}
+.card{
+    background-color: transparent;
+    color: white;
+    text-align: center;
+    border: 2px solid white;
+    padding: 3px;
+}
+.card:hover{
+    border: 2px solid green;
+}
+.img-c{
+    width: auto;
+}
+.c-h{
+    margin-top: auto;
+    font-family: "Noto Sans Thaana", sans-serif;
+}
+.c-p{
+    margin: auto;
+    font-family: "Outfit", sans-serif;
+}
+.welcome{
+    color: skyblue;
+    text-align: center;
+}
+.img-logo{
+    width: 50px;
+    text-align: center;
+    margin: 10px;
+}
+.logo-img{
+    text-align: center;
+}
+
+
